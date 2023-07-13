@@ -3,11 +3,11 @@
 3. Right Click inside the CLI folder > Open in Terminal
 4. Check python version. Run:
 
-    * python3 --version (Python 3.6 or upper should run)
+    * `python3 --version` (Python 3.6 or upper should run)
 
 5. Check if pip is installed - Run:
 
-    * pip3 --version
+    * `pip3 --version`
     * If not installed run: `sudo apt install python3-pip` (This is for Ubuntu/Debian-based distributions ONLY)
 
 6. Install script dependencies. Run:
