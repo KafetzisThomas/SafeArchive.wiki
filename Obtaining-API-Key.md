@@ -16,4 +16,4 @@ To sync your backups to your cloud account (Google Drive), you will need an "Oau
 
 6. Rename the file to `client_secrets.json` and place it in the path that the script exists.
 
-7. Toggle the '**Back up to Cloud**' switch on the GUI, and it will ask you to log in.
+7. Toggle the '**Back up to Cloud**' switch on the GUI, and it will ask you to log in. If you're using the CLI version you need to set the JSON value to `true`.
