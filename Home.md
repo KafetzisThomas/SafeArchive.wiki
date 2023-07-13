@@ -18,8 +18,7 @@ Allows you to backup your essential local files (+cloud support) quickly and sch
 
 # Install Instructions:
 
-* Linux Instructions - not available yet
-* MacOS Instructions - not available yet
+* [Linux & MacOS Instructions](https://github.com/KafetzisThomas/SafeArchive/wiki/Linux-&-MacOS-Instructions)
 * Windows (N/A - the exe doesn't require install)
 
 # Key Articles:
