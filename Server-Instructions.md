@@ -1,6 +1,6 @@
 1. Download the "Source Code (Zip)" folder from the latest release
 2. Extract it into a folder somewhere
-3. Right Click inside the CLI folder > Open in Terminal
+3. Navigate to the CLI folder
 4. Check python version. Run:
 
     * `python3 --version` (Python 3.6 or upper should run)
