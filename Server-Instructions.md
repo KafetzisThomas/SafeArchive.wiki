@@ -16,7 +16,3 @@
 6. Run the script:
 
     `python3 cli.py`
-
-7. Remember if you want your backups to sync in your cloud, you will need to get an API key
-
-    * Instructions can be found on this wiki page: [Obtaining API Key](https://github.com/KafetzisThomas/SafeArchive/wiki/Obtaining-API-Key)
