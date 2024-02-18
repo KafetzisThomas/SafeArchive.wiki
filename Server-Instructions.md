@@ -1,4 +1,4 @@
-1. Download the "Source Code (Zip)" folder from the latest release
+1. Download the "**Source Code (Zip)**" folder from the latest release
 2. Extract it & navigate to the CLI folder
 3. Check python version. Run:
 
