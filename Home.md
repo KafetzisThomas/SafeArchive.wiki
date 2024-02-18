@@ -12,6 +12,7 @@ Securely backup and manage your files locally and in the cloud [ Windows, macOS,
 * System Tray Integration
 * System Notifications
 * Backup Restoration
+* Backup Encryption
 
 # Install Instructions:
 
