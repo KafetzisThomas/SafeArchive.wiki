@@ -1,6 +1,6 @@
 # What is SafeArchive
 
-Allows you to backup your essential local files (+cloud support) quickly and schedule past backup deletions to optimize storage space.
+Securely backup and manage your files locally and in the cloud [ Windows, macOS, Linux (desktop, server) ]
 
 # Features
 
