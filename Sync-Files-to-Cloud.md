@@ -25,11 +25,11 @@ To sync your backups to your Dropbox, you will need an access token to make the 
 
 1. Visit the [Dropbox Developer Console](https://dropbox.com/developers/apps) and make your own app.
 
-2. Choose **'Scoped access'** and **'App folder'** access.
+2. Choose **Scoped access** and **App folder** access.
 
 3. Give your app a descriptive name.
 
-4. Navigate to the "Permissions" tab and enable the following permissions:
+4. Navigate to the **Permissions** tab and enable the following permissions:
     * files.metadata.write
     * files.metadata.read
     * files.content.write
