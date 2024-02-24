@@ -1,4 +1,4 @@
-# [Option 1] Setting Up Google Drive
+# [Option 1] Set Up For Google Drive
 
 To sync your backups to your Google Drive, you will need an "Oauth2" credential
 
@@ -21,7 +21,7 @@ To sync your backups to your Google Drive, you will need an "Oauth2" credential
 8. Select **Google Drive** as the storage provider
 
 
-# [Option 2] Setting Up Dropbox
+# [Option 2] Set Up For Dropbox
 
 To sync your backups to your Dropbox, you will need an access token
 
@@ -45,7 +45,7 @@ To sync your backups to your Dropbox, you will need an access token
 8. Select **Dropbox** as the storage provider
 
 
-# [Option 3] Setting Up Mega
+# [Option 3] Set Up For Mega
 
 1. Enable the **'Back up to Cloud'** option (GUI) or set the corresponding JSON value to **true** (CLI)
 
