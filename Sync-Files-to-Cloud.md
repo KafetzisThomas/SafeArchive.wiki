@@ -1,4 +1,4 @@
-# [Option 1]: Setting Up a Google Cloud Project / Obtaining API Credentials
+# [Option 1]: Setting Up Google Drive
 
 To sync your backups to your cloud account (Google Drive), you will need an "Oauth2" credential to make the GUI switch to work.
 
