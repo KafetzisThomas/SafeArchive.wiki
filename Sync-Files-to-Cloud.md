@@ -34,7 +34,7 @@ To sync your backups to your Dropbox, you will need an access token to make the 
     * files.metadata.read
     * files.content.write
     * files.content.read
-5. Click **'Generate'** to create an access token.
+5. Click **Generate** to create an access token.
 
 6. Grab token and paste it to the **'dropbox_access_token'** field (within settings.json)
 
