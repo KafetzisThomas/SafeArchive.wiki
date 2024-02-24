@@ -17,3 +17,27 @@ To sync your backups to your Google Drive, you will need an "Oauth2" credential 
 6. Rename the file to `client_secrets.json` and place it in the path that the script exists.
 
 7. Toggle the '**Back up to Cloud**' switch on the GUI, set **Google Drive** as storage provider on settings window and it will ask you to log in once you press the **Backup** button. If you're using the CLI version you need to set the JSON value to `true`.
+
+
+# [Option 2] Setting Up Dropbox
+
+To sync your backups to your Dropbox, you will need an access token to make the GUI switch to work.
+
+1. Visit the [Dropbox Developer Console](https://dropbox.com/developers/apps) and make your own app.
+
+2. Choose **'Scoped access'** and **'App folder'** access.
+
+3. Give your app a descriptive name.
+
+4. Navigate to the "Permissions" tab and enable the following permissions:
+    * files.metadata.write
+    * files.metadata.read
+    * files.content.write
+    * files.content.read
+5. Click **'Generate'** to create an access token.
+
+6. Grab token and paste it to the **'dropbox_access_token'** field (within settings.json)
+
+7. Enable the **'Back up to Cloud'** option (GUI) or set the corresponding JSON value to **true** (CLI).
+
+8. Select **Dropbox** as the storage provider.
