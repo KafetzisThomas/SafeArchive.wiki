@@ -21,5 +21,5 @@ Securely backup and manage your files locally and in the cloud [ Windows, macOS,
 
 # Key Articles:
 
-* ### [Optional: API Key / Google Cloud Project Setup Instructions](https://github.com/KafetzisThomas/SafeArchive/wiki/Obtaining-API-Key)
+* ### [Sync Files to Cloud](https://github.com/KafetzisThomas/SafeArchive/wiki/Sync-Files-to-Cloud)
 * ### [Server Instructions](https://github.com/KafetzisThomas/SafeArchive/wiki/Server-Instructions)
