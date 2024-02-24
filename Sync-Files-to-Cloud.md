@@ -51,4 +51,4 @@ To sync your backups to your Dropbox, you will need an access token
 
 2. Select **Mega** as the storage provider
 
-3. Edit the configuration file (settings.json) and add your Mega email and password to the corresponding JSON keys (for enhanced security, option to set credentials as environment variables will be implemented)
+3. Edit the configuration file (settings.json) and add your Mega **'email'** and **'password'** to the corresponding JSON keys **(for enhanced security, option to set credentials as environment variables will be implemented)**
