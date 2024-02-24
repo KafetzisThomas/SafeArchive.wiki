@@ -1,6 +1,6 @@
 # [Option 1] Setting Up Google Drive
 
-To sync your backups to your Google Drive, you will need an "Oauth2" credential to make the GUI switch to work.
+To sync your backups to your Google Drive, you will need an "Oauth2" credential.
 
 1. Go to [Google APIs Console](https://console.cloud.google.com/) and make your own project.
 
@@ -21,7 +21,7 @@ To sync your backups to your Google Drive, you will need an "Oauth2" credential 
 
 # [Option 2] Setting Up Dropbox
 
-To sync your backups to your Dropbox, you will need an access token to make the GUI switch to work.
+To sync your backups to your Dropbox, you will need an access token.
 
 1. Visit the [Dropbox Developer Console](https://dropbox.com/developers/apps) and make your own app.
 
