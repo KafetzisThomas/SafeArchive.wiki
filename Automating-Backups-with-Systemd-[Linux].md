@@ -58,3 +58,17 @@ WantedBy=multi-user.target
 * To remove the service file **(optional)**:
      * RPM: `sudo rm /etc/systemd/system/safearchive_service.service`
      * Debian: `sudo rm /lib/systemd/system/safearchive_service.service`
+
+### About automatic.py
+This script is designed for automatic backups in the background
+
+**Current Functionality:**
+
+* Performs automatic backups at specified intervals
+* May require user interaction for certain tasks (details provided within the script)
+
+**Future Development:**
+
+* Actively working to eliminate the need for user interaction, making backups entirely automated
+
+**Please note:** This script might still be under development, and its functionality might change in future versions
