@@ -26,7 +26,7 @@ WantedBy=multi-user.target
 Explanation of Placeholders:
 
 * '**User**': Replace username with your user account.
-* '**Group**': Replace with another group (optional).
+* '**Group**': Replace with another group **(optional)**.
 * '**/path/to/automatic.py**': Replace with the actual filepath of automatic.py (.../SafeArchive/CLI/automatic.py).
 
 3. Reload systemd configuration
