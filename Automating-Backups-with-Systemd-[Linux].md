@@ -30,7 +30,7 @@ WantedBy=multi-user.target
 
 * '**User**': Replace username with your user account
 * '**Group**': Replace with another group **(optional)**
-* '**/path/to/CLI/directory**': Replace with script location
+* '**/path/to/CLI/directory**': Replace with the folderpath of **CLI** folder
 * '**/path/to/automatic.py**': Replace with the actual filepath of automatic.py (.../SafeArchive/CLI/automatic.py)
 
 4. Reload systemd configuration
