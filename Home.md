@@ -22,4 +22,5 @@ Securely backup and manage your files locally and in the cloud [ Windows, macOS,
 # Key Articles:
 
 * ### [Sync Files to Cloud](https://github.com/KafetzisThomas/SafeArchive/wiki/Sync-Files-to-Cloud)
+* ### [Automating Backups with Systemd [Linux]](https://github.com/KafetzisThomas/SafeArchive/wiki/Automating-Backups-with-Systemd-%5BLinux%5D)
 * ### [Server Instructions](https://github.com/KafetzisThomas/SafeArchive/wiki/Server-Instructions)
