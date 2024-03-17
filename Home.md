@@ -1,7 +1,6 @@
 # What is SafeArchive
 
-Securely backup and manage your files locally and in the cloud.
-***
+Securely backup and manage your files locally and in the cloud\
 Available for: Windows, macOS, Linux (desktop, server)
 
 # Features
