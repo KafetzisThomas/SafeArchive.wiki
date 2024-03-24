@@ -1,6 +1,6 @@
 If you're cautious about using the executable files provided with each release or need to package the program yourself, follow these steps. This guide can also serve as a helpful resource if any future releases contain broken executable files.
 
-1. Clone the repo, navigate to the local folder of it and install the requirements using:
+1. Clone the repo, navigate to the local folder **GUI** and install the requirements using:
 
    `$ pip install -r requirements.txt`
 
